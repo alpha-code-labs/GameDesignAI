@@ -1,0 +1,44 @@
+# ---------------------
+# Python / FastAPI backend
+# ---------------------
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Local Chroma DB (do NOT push)
+data/chroma/
+
+# Raw + cleaned + chunk data (do NOT push)
+data/raw/
+data/cleaned/
+data/chunks/
+data/logs/
+
+# If you have large temp files
+data/tmp/
+
+# ---------------------
+# Node / React frontend
+# ---------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Mac system junk
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
