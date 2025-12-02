@@ -1,5 +1,6 @@
-requests
-beautifulsoup4
-lxml
-tqdm
+fastapi
+uvicorn[standard]
 python-dotenv
+openai
+chromadb
+pydantic
